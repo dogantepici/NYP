@@ -2,6 +2,7 @@
   <Folder Name="/Çözüm Öğeleri/">
     <File Path="README.md" />
   </Folder>
+  <Project Path="Final_Sürümü/Final_Sürümü.csproj" Id="5c750f65-2272-4cab-a626-ddd350a95b45" />
   <Project Path="NYP-proje1/NYP-proje1.csproj" />
   <Project Path="NYP_Hafta2/NYP_Hafta2.csproj" Id="e97ac33e-d782-45ab-9f4b-1cf6e999e403" />
   <Project Path="NYP_Hafta3/NYP_Hafta3.csproj" Id="14b55b8f-a1e9-4f26-8bb6-531e45847705" />
