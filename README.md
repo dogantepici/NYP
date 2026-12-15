@@ -1,3 +1,4 @@
+Not: NYP-proje1 klasörü 1. hafta başlangıç projesini içermektedir.
 ## 3. Hafta - Soruları
 
 ### 1. CihazYoneticisi neden oluşturuldu?
